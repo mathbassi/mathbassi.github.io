@@ -16,7 +16,7 @@
 <html lang="pt-BR">
 	<head>
 		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
 		<title>Mirrors Path</title>
 		<style>
 @font-face {
@@ -140,7 +140,8 @@ body {
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<script>(function(){var v=document.querySelector('meta[name=viewport]');if(v&&v.content.indexOf('viewport-fit')<0)v.content+=', viewport-fit=cover';if(!navigator.standalone)return;var D=Object.getOwnPropertyDescriptor(window,'innerHeight');var real=D&&D.get?function(){return D.get.call(window);}:function(){return document.documentElement.clientHeight;};Object.defineProperty(window,'innerHeight',{configurable:true,get:function(){var r=real(),a=screen.width,b=screen.height;var full=r>=window.innerWidth?Math.max(a,b):Math.min(a,b);return Math.max(r,full);}});})();</script>
+<script>(function(){var v=document.querySelector('meta[name=viewport]');if(v&&v.content.indexOf('viewport-fit')<0)v.content+=', viewport-fit=cover';if(!navigator.standalone)return;var D=Object.getOwnPropertyDescriptor(window,'innerHeight');var real=D&&D.get?function(){return D.get.call(window);}:function(){return document.documentElement.clientHeight;};var probe=null;function underBar(){if(!document.body)return true;if(!probe){probe=document.createElement('div');probe.style.cssText='position:fixed;left:0;top:0;width:0;height:0;visibility:hidden;pointer-events:none;padding-top:env(safe-area-inset-top,0px);';document.body.appendChild(probe);}return(parseFloat(getComputedStyle(probe).paddingTop)||0)>0;}Object.defineProperty(window,'innerHeight',{configurable:true,get:function(){var r=real();if(!underBar())return r;var a=screen.width,b=screen.height;var full=r>=window.innerWidth?Math.max(a,b):Math.min(a,b);return Math.max(r,full);}});})();</script>
+<meta name="theme-color" content="#080d33">
 <meta name="apple-mobile-web-app-title" content="Mirrors Path">
 <style>html,body{background:#060314;overscroll-behavior:none;touch-action:none;}#canvas{position:fixed;top:0;left:0;}</style>
 	</head>
