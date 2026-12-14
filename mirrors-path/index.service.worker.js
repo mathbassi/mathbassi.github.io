@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797243701|11878994';
+const CACHE_VERSION = '1797244223|11797486';
 /** @type {string} */
 const CACHE_PREFIX = 'Mirrors Path-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
