@@ -99,7 +99,6 @@ body {
 <script>(function(){var v=document.querySelector('meta[name=viewport]');if(v&&v.content.indexOf('viewport-fit')<0)v.content+=', viewport-fit=cover';if(!navigator.standalone)return;var D=Object.getOwnPropertyDescriptor(window,'innerHeight');var real=D&&D.get?function(){return D.get.call(window);}:function(){return document.documentElement.clientHeight;};Object.defineProperty(window,'innerHeight',{configurable:true,get:function(){var r=real(),a=screen.width,b=screen.height;var full=r>=window.innerWidth?Math.max(a,b):Math.min(a,b);return Math.max(r,full);}});})();</script>
 <meta name="apple-mobile-web-app-title" content="Mirrors Path">
 <style>html,body{background:#000;overscroll-behavior:none;touch-action:none;}#canvas{position:fixed;top:0;left:0;}</style>
-<script>(function(){var d=document.createElement('div');d.style.cssText='position:fixed;top:0;left:0;visibility:hidden;pointer-events:none;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)';function m(){if(!d.parentNode)document.body.appendChild(d);var s=getComputedStyle(d);window.__safeTop=parseFloat(s.paddingTop)||0;window.__safeBottom=parseFloat(s.paddingBottom)||0;}document.addEventListener('DOMContentLoaded',m);addEventListener('resize',m);addEventListener('orientationchange',m);})();</script>
 	</head>
 	<body>
 		<canvas id="canvas">
@@ -118,7 +117,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":58460776,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":59047480,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
